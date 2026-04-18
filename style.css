@@ -1,0 +1,54 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#0f0f0f;
+  color:white;
+}
+
+.hero{
+  height:70vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero h1{
+  font-size:4rem;
+}
+
+.filters{
+  text-align:center;
+  margin:30px 0;
+}
+
+.filters button{
+  padding:10px 20px;
+  margin:5px;
+  cursor:pointer;
+}
+
+.portfolio{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+.card iframe{
+  width:100%;
+  height:200px;
+  border:none;
+}
+
+.card span{
+  display:block;
+  margin-top:8px;
+  text-align:center;
+}
